@@ -4,6 +4,11 @@ All notable changes to the pbchase's web site will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), 
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [0.8.1] - 2026-12-14
+### Changed
+- Bump shell-quote and brace-expansion dependencies (dependabot)
+- Bump cross-spawn and semver via npm audit fix (Philip Chase)
+
 ## [0.8.0] - 2026-06-12
 ### Added
 - Add buggy_bar_v2.1.0 post and assets (Philip Chase)
